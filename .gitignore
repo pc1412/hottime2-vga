@@ -1,0 +1,8 @@
+*.BIN
+*.COM
+*.EXE
+*.DTA
+*.ZIP
+*.o
+*.raw
+__pycache__/
